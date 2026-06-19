@@ -1,0 +1,19 @@
+topic: <subject-slug>
+updatedAt: YYYY-MM-DD
+status: in-progress  # in-progress | complete | abandoned | superseded
+requestedOutputs: []  # subset of: brief, adr, split, full (full = brief + adr + split); investigation-notes.md is always produced and is not recorded here
+producedOutputs: []   # what was actually written
+
+completionChecklist:
+  architectureIntentExplicit: false
+  adrPreparedOrExplicitlySkipped: false
+  deliverySlicesDecomposedOrExplicitlySkipped: false
+  assumptionsAndGapsVisible: false
+
+# Optional — populate only when story-point estimation is produced during decomposition (Step 5a).
+# Maps each delivery slice (use the story-split.md slice ID) to its Fibonacci story-point estimate.
+# Every slice must be <= 5 SP; split anything larger before recording it.
+storyPointEstimates: {}  # e.g. { BE-1: 3, BE-2: 2, FE-1: 2, DO-1: 2 }
+
+resultingStories: []  # Jira ticket IDs — populated by user after story creation
+notes: []

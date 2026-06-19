@@ -1,0 +1,94 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Workspace: Init submodules",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder:scripts}/../scripts/init.ps1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder:scripts}/.."
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Workspace: Update submodules",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder:scripts}/../scripts/update.ps1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder:scripts}/.."
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Workspace: Generate fusion.code-workspace",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder:scripts}/../scripts/gen-workspace.ps1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder:scripts}/.."
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Workspace: Add submodule",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder:scripts}/../scripts/add-submodule.ps1",
+        "-Name",
+        "${input:submoduleName}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder:scripts}/.."
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Workspace: Audit Copilot instructions",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder:scripts}/../scripts/audit-copilot-instructions.ps1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder:scripts}/.."
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "submoduleName",
+      "type": "promptString",
+      "description": "Local folder name under repos/ (e.g. my-repo)"
+    }
+  ]
+}

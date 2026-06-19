@@ -1,0 +1,9 @@
+# Skill files, rules, agent definitions, and instruction markdown — structural
+# content with precise formatting that must not be auto-reformatted by prettier.
+.claude/**
+
+# Submodule content — each repo manages its own formatting rules independently.
+repos/**
+
+# Run artifacts — planning and execution documents, not source code.
+agent/runs/**

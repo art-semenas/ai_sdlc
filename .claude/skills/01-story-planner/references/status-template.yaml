@@ -1,0 +1,44 @@
+ticket: FUBP-1234
+updatedAt: 2026-03-19
+classification: full # lightweight | full
+overallStatus: not-started # not-started | in-progress | blocked | completed | returned-to-planner
+
+acceptanceCriteria:
+  - id: AC1
+    text: First acceptance criterion
+    status: not-started
+
+tasks:
+  - title: First implementation task
+    status: not-started
+
+validation:
+  compile: not-run
+  lint: not-run
+  unitTests: not-run
+  integrationTests: not-run
+  coverage: not-run
+  # Add repo-specific keys as needed (e.g. e2e: not-run)
+
+gates:
+  executionReadiness:
+    candidateReposRationale: false
+    changeSurfacesIdentified: false
+    validationRelevant: false
+  implementationStability:
+    tasksResolved: false
+    criteriaEvaluated: false
+    validationRecorded: false
+    e2eDecisionExplicit: false
+  pipelineCompletion: # set by 03-docs-reconciliation or 02-story-runner inline docs check
+    docsReconciled: false
+    changedReposRecorded: false
+
+blockers: []
+notes: []
+# notes: record branch decisions, activated repos, dependency-consumption strategy changes
+# (for example published package vs local alias vs local build artifact), and when
+# earlier assumptions become stale so later sessions do not continue from obsolete context.
+discoveries: []
+# discoveries: scope-adjacent findings that do not require replanning.
+# See CLAUDE.md section 6a for materiality rules.
